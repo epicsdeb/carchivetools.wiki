@@ -34,6 +34,8 @@
 
 # Problems
 
+* UI details when PVTypeInfo (otherwise abort)
+
 * Fix init script ordering (shutdown engine before etl)
 
 * quick-chart
