@@ -48,6 +48,7 @@
 
 * operators give last sample before start time?
 
+* Add a link/page for version number of all components
 
 * Where do invalid time stamps come from?
 
