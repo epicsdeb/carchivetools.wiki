@@ -1,3 +1,4 @@
+# TODO
 
 * Build from source
 
@@ -31,7 +32,7 @@
  * # of PB serialization threads
  * # of CAJ I/O threads
 
-Problems
+# Problems
 
 * Fix init script ordering (shutdown engine before etl)
 
@@ -48,9 +49,11 @@ Problems
 
 * Where do invalid time stamps come from?
 
+## Troubleshooting
 
+   tcpdump -i eth4 udp dst port 5064
 
-Wierd exceptions
+## Wierd exceptions
 
     java.nio.channels.CancelledKeyException
             at sun.nio.ch.SelectionKeyImpl.ensureValid(SelectionKeyImpl.java:73)
