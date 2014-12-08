@@ -5,6 +5,7 @@
 ## Information
 
 * document binning/operators
+* document the results (actual fields) in the report
 
 ## Web UI
 
