@@ -25,6 +25,8 @@
 
 * edit archiver integration
 
+* change logo on UI
+
 Problems
 
 * xf23id-ca Webapp is not in correct state
