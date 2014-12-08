@@ -55,7 +55,7 @@ CA protocol disector https://github.com/mdavidsaver/cashark
 
     tcpdump -i eth4 udp dst port 5064
 
-## Wierd exceptions
+## Weird exceptions
 
     java.nio.channels.CancelledKeyException
             at sun.nio.ch.SelectionKeyImpl.ensureValid(SelectionKeyImpl.java:73)
@@ -71,5 +71,8 @@ CA protocol disector https://github.com/mdavidsaver/cashark
             at java.lang.Thread.run(Thread.java:745)
 
 
-
     1092851160 [http-bio-17666-exec-5] INFO  config.org.epics.archiverappliance.config.DefaultConfigService  - Webapp is not in correct state for postStartup ENGINE. It is in POST_STARTUP_RUNNING
+
+
+    282038 [http-bio-17665-exec-5] ERROR org.epics.archiverappliance.mgmt.bpl.AddAliasAction  - We seem to have a PVTypeInfo for pv XF:23ID1-BI{Diag:5-Cam:1}Stats2:MinCall 
+but it is not yet assigned?
