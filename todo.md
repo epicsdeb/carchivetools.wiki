@@ -35,13 +35,14 @@
  * # of PB serialization threads
  * # of CAJ I/O threads
 
+# Code changes
+* quick-chart
+* PV name search time
+
 # Problems
 
-
 * Fix init script ordering (shutdown engine before etl)
-* quick-chart
 * xf23id-ca Webapp is not in correct state
-* PV name search time
 * Where do invalid time stamps come from? (MD)
 
 ## Troubleshooting
