@@ -2,35 +2,34 @@
 
 * Build from source (Done)
 
+## Information
+
+* document binning/operators
 ## Web UI
 
 * change logo on UI
 * UI regex/wildcard pause/resume
 * UI details when PVTypeInfo (otherwise abort)
 * delete/edit archiver integration
+* Add a link/page for version number of all components
+
+## Operators
+
+* Operator combining?
+* Testing operators
+* post-processing in ETL to decimate (DB post proc.)
+* add dead-band post-procsser
+* operators give last sample before start time?
 
 ## Other
 
-* Operator combining?
-
-* Testing operators
-
-* document binning/operators
-
 * CAJ search algorithm
-
 * appl. Monitoring
-
 * Policy (event/storage rate)
-
 * file converter (cosylab)
  * SQL writing? (BPL for adding w/o archiving?)
  * PB file invarients (monotonic
-
-* post-processing in ETL to decimate (DB post proc.)
-
 * xmlrpc query startegy
-
 * Engine performance tuning
  * # of PB serialization threads
  * # of CAJ I/O threads
@@ -39,20 +38,10 @@
 
 
 * Fix init script ordering (shutdown engine before etl)
-
 * quick-chart
-
 * xf23id-ca Webapp is not in correct state
-
-* add dead-band post-procsser
-
 * PV name search time
-
-* operators give last sample before start time?
-
-* Add a link/page for version number of all components
-
-* Where do invalid time stamps come from?
+* Where do invalid time stamps come from? (MD)
 
 ## Troubleshooting
 
