@@ -71,3 +71,17 @@ CA protocol disector https://github.com/mdavidsaver/cashark
 
     282038 [http-bio-17665-exec-5] ERROR org.epics.archiverappliance.mgmt.bpl.AddAliasAction  - We seem to have a PVTypeInfo for pv XF:23ID1-BI{Diag:5-Cam:1}Stats2:MinCall 
 but it is not yet assigned?
+
+
+
+## Requirements for the dead band operator
+Intent is mimic ADEL; targeted at decimation
+
+We have some notion of a "last" value that was written out.
+1) The very first sample we get we write out and that becomes the last value.
+2) Diff = Math.abs(current value - last value)
+3) If Diff >= ADEL
+3.1) Write out value
+3.2) Update last known value
+4) If either current value or previous value is NAN/INF, unconditionally write out current value and update last known value 
+
