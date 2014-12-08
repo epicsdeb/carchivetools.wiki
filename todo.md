@@ -29,6 +29,10 @@
 
 Problems
 
+* Fix init script ordering (shutdown engine before etl)
+
+* quick-chart
+
 * xf23id-ca Webapp is not in correct state
 
 * add dead-band post-procsser
