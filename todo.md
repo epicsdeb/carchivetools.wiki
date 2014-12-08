@@ -78,10 +78,10 @@ but it is not yet assigned?
 Intent is mimic ADEL; targeted at decimation
 
 We have some notion of a "last" value that was written out.
-1) The very first sample we get we write out and that becomes the last value.
-2) Diff = Math.abs(current value - last value)
-3) If Diff >= ADEL
-3.1) Write out value
-3.2) Update last known value
-4) If either current value or previous value is NAN/INF, unconditionally write out current value and update last known value 
+* The very first sample we get we write out and that becomes the last value.
+* Diff = Math.abs(current value - last value)
+* If Diff >= ADEL
+ * Write out value
+ * Update last known value
+* If either current value or previous value is NAN/INF, unconditionally write out current value and update last known value 
 
