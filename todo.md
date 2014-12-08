@@ -1,6 +1,13 @@
 # TODO
 
-* Build from source
+* Build from source (Done)
+
+## Web UI
+
+* change logo on UI
+* UI regex/wildcard pause/resume
+* UI details when PVTypeInfo (otherwise abort)
+* delete/edit archiver integration
 
 * Operator combining?
 
@@ -12,8 +19,6 @@
 
 * appl. Monitoring
 
-* UI regex/wildcard pause/resume
-
 * Policy (event/storage rate)
 
 * file converter (cosylab)
@@ -24,17 +29,12 @@
 
 * xmlrpc query startegy
 
-* edit archiver integration
-
-* change logo on UI
-
 * Engine performance tuning
  * # of PB serialization threads
  * # of CAJ I/O threads
 
 # Problems
 
-* UI details when PVTypeInfo (otherwise abort)
 
 * Fix init script ordering (shutdown engine before etl)
 
