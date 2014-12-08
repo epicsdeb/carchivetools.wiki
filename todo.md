@@ -20,7 +20,9 @@
 * Testing operators
 * post-processing in ETL to decimate (DB post proc.)
 * add dead-band post-procsser
+ * See requirements below
 * operators give last sample before start time?
+ * Provided test data (MD)
 
 ## Other
 
