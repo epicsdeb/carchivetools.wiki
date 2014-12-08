@@ -27,6 +27,10 @@
 
 * change logo on UI
 
+* Engine performance tuning
+ * # of PB serialization threads
+ * # of CAJ I/O threads
+
 Problems
 
 * Fix init script ordering (shutdown engine before etl)
