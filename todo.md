@@ -1,0 +1,60 @@
+
+* Build from source
+
+* Operator combining?
+
+* Testing operators
+
+* document binning/operators
+
+* CAJ search algorithm
+
+* appl. Monitoring
+
+* UI regex/wildcard pause/resume
+
+* Policy (event/storage rate)
+
+* file converter (cosylab)
+ * SQL writing? (BPL for adding w/o archiving?)
+ * PB file invarients (monotonic
+
+* post-processing in ETL to decimate (DB post proc.)
+
+* xmlrpc query startegy
+
+* edit archiver integration
+
+Problems
+
+* xf23id-ca Webapp is not in correct state
+
+* add dead-band post-procsser
+
+* PV name search time
+
+* operators give last sample before start time?
+
+
+* Where do invalid time stamps come from?
+
+
+
+Wierd exceptions
+
+    java.nio.channels.CancelledKeyException
+            at sun.nio.ch.SelectionKeyImpl.ensureValid(SelectionKeyImpl.java:73)
+            at sun.nio.ch.SelectionKeyImpl.readyOps(SelectionKeyImpl.java:87)
+            at java.nio.channels.SelectionKey.isWritable(SelectionKey.java:312)
+            at com.cosylab.epics.caj.impl.CATransport.handleEvent(CATransport.java:361)
+            at com.cosylab.epics.caj.impl.reactor.lf.LeaderFollowersHandler.handleEvent(LeaderFollowersHandler.java:77)
+            at com.cosylab.epics.caj.impl.reactor.Reactor.processInternal(Reactor.java:400)
+            at com.cosylab.epics.caj.impl.reactor.Reactor.process(Reactor.java:284)
+            at com.cosylab.epics.caj.impl.reactor.lf.LeaderFollowersHandler.run(LeaderFollowersHandler.java:91)
+            at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+            at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:615)
+            at java.lang.Thread.run(Thread.java:745)
+
+
+
+    1092851160 [http-bio-17666-exec-5] INFO  config.org.epics.archiverappliance.config.DefaultConfigService  - Webapp is not in correct state for postStartup ENGINE. It is in POST_STARTUP_RUNNING
