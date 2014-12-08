@@ -14,6 +14,7 @@
 * UI details when PVTypeInfo (otherwise abort)
 * delete/edit archiver integration
 * Add a link/page for version number of all components
+* Total storage rate by PV name/pattern
 
 ## Operators
 
