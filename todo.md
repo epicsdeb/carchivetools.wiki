@@ -74,8 +74,14 @@ CA protocol disector https://github.com/mdavidsaver/cashark
     1092851160 [http-bio-17666-exec-5] INFO  config.org.epics.archiverappliance.config.DefaultConfigService  - Webapp is not in correct state for postStartup ENGINE. It is in POST_STARTUP_RUNNING
 
 
-    282038 [http-bio-17665-exec-5] ERROR org.epics.archiverappliance.mgmt.bpl.AddAliasAction  - We seem to have a PVTypeInfo for pv XF:23ID1-BI{Diag:5-Cam:1}Stats2:MinCall 
-but it is not yet assigned?
+    282038 [http-bio-17665-exec-5] ERROR org.epics.archiverappliance.mgmt.bpl.AddAliasAction  - We seem to have a PVTypeInfo for pv XF:23ID1-BI{Diag:5-Cam:1}Stats2:MinCall but it is not yet assigned?
+
+
+    237238 [MgmtArchivePVWorkflow1] ERROR org.epics.archiverappliance.mgmt.archivepv.ArchivePVState  - Aborting archive request for pv SR:C29-TS{EVR:F1B-Out:FP4}WfCalc:Delay-SP Reason: 
+    237240 [MgmtArchivePVWorkflow1] ERROR org.epics.archiverappliance.mgmt.archivepv.ArchivePVState  - Aborting archive request for pv SR:C29-TS{EVR:F1A-DlyGen:0}Delay-SP Reason: 
+    237241 [MgmtArchivePVWorkflow1] ERROR org.epics.archiverappliance.mgmt.archivepv.ArchivePVState  - Aborting archive request for pv SR:C29-MG{Dig:Inj1}TStart:Chan1-SP Reason: 
+    237243 [MgmtArchivePVWorkflow1] ERROR org.epics.archiverappliance.mgmt.archivepv.ArchivePVState  - Aborting archive request for pv SR:C29-MG{Dig:Inj1}Max:Chan4-I Reason: 
+    237244 [MgmtArchivePVWorkflow1] ERROR org.epics.archiverappliance.mgmt.archivepv.ArchivePVState  - Aborting archive request for pv SR:C29-MG{Dig:Inj1}Max:Chan5-I Reason: 
 
 
 
