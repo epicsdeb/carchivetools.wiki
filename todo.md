@@ -89,4 +89,4 @@ We have some notion of a "last" value that was written out.
  * Write out value
  * Update last known value
 * If either current value or previous value is NAN/INF, unconditionally write out current value and update last known value 
-
+* Also need to to write out when alarm severity changes (MD)
