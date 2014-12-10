@@ -15,7 +15,7 @@
 * delete/edit archiver integration
 * Add a link/page for version number of all components
 * Total storage rate by PV name/pattern
-* Pause all on currently disconnected PVs report
+* Pause on currently disconnected PVs report (Done)
 
 ## Operators
 
