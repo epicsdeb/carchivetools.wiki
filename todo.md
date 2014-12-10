@@ -12,7 +12,7 @@
 * change logo on UI (Done)
 * UI regex/wildcard pause/resume (Done)
 * UI details when PVTypeInfo (otherwise abort)
-* delete/edit archiver integration
+* delete archiver integration (Done)
 * Add a link/page for version number of all components (Done)
 * Total storage rate by PV name/pattern
 * Pause on currently disconnected PVs report (Done)
