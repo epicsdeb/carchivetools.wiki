@@ -22,7 +22,7 @@
 * Operator combining?
 * Testing operators
 * post-processing in ETL to decimate (DB post proc.)
-* add dead-band post-procsser
+* add dead-band post-procsser (Done)
  * See requirements below
 * operators give last sample before start time? (done)
  * Provided test data (MD) (done)
