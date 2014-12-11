@@ -19,7 +19,7 @@
 
 ## Operators
 
-* Operator combining?
+* Operator combining? (MD)
 * Testing operators (Done)
 * post-processing in ETL to decimate (DB post proc.) 
 * add dead-band post-procsser (Done)
@@ -29,13 +29,13 @@
 
 ## Other
 
-* CAJ search algorithm
-* appl. Monitoring
-* Policy (event/storage rate)
+* CAJ search algorithm (MS)
+* appl. Monitoring (MD)
+* Policy (event/storage rate) (MD)
 * file converter (cosylab)
  * SQL writing? (BPL for adding w/o archiving?)
  * PB file invarients (monotonic
-* xmlrpc query startegy
+* xmlrpc query startegy 
 * Engine performance tuning
  * # of PB serialization threads
  * # of CAJ I/O threads
