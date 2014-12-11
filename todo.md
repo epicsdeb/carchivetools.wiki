@@ -29,6 +29,7 @@
 
 ## Other
 
+* For array PVs, allow policy to set number of elements used in the subscription.
 * CAJ search algorithm (MS)
 * appl. Monitoring (MD)
 * Policy (event/storage rate) (MD)
