@@ -34,8 +34,8 @@
 * appl. Monitoring (MD)
 * Policy (event/storage rate) (MD)
 * file converter (cosylab)
- * SQL writing? (BPL for adding w/o archiving?)
- * PB file invarients (monotonic
+ * SQL writing? (BPL for adding w/o archiving?) (Done)
+ * PB file invariants (monotonically increasing timestamps; all timestamps in the file must be contained within the partition indicated by the name of the file; files have one header and one sample per file)
 * xmlrpc query startegy 
 * Engine performance tuning
  * # of PB serialization threads
