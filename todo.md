@@ -43,7 +43,7 @@
 
 # Code changes
 * quick-chart
-* PV name search time
+* PV name search time (Done)
 
 # Problems
 
