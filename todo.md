@@ -4,50 +4,50 @@
 
 ## Information
 
-* document binning/operators
-* document the results (actual fields) in the report
+* document binning/operators (ticket)
+ * Operator combining? (MD)
+* document the results (actual fields/key names) in the report (ticket)
 
 ## Web UI
 
 * change logo on UI (Done)
 * UI regex/wildcard pause/resume (Done)
-* UI details when PVTypeInfo (otherwise abort) (Done)
-* delete archiver integration (Done)
+* UI details when PVTypeInfo (otherwise abort) (Done) (MD verify)
+* delete archiver integration (Done) (MD verify)
 * Add a link/page for version number of all components (Done)
-* Total storage rate by PV name/pattern
+* Total storage rate by PV name/pattern (ticket)
 * Pause on currently disconnected PVs report (Done)
 
 ## Operators
 
-* Operator combining? (MD)
 * Testing operators (Done)
 * post-processing in ETL to decimate (DB post proc.) 
 * add dead-band post-procsser (Done)
  * See requirements below
-* operators give last sample before start time? (done)
+* operators give last sample before start time? (done) (MD verify?)
  * Provided test data (MD) (done)
 
 ## Other
 
-* For array PVs, allow policy to set number of elements used in the subscription.
-* CAJ search algorithm (MS)
+* For array PVs, allow policy to set number of elements used in the subscription. (ticket)
+* CAJ search algorithm (MD test/review)
 * appl. Monitoring (MD)
 * Policy (event/storage rate) (MD)
 * file converter (cosylab)
  * SQL writing? (BPL for adding w/o archiving?) (Done)
- * PB file invariants (monotonically increasing timestamps; all timestamps in the file must be contained within the partition indicated by the name of the file; files have one header and one sample per file)
-* xmlrpc query startegy 
+ * PB file invariants (monotonically increasing timestamps; all timestamps in the file must be contained within the partition indicated by the name of the file; files have one header and one sample per line)
+* xmlrpc query startegy (ticket)
 * Engine performance tuning
  * # of PB serialization threads
  * # of CAJ I/O threads
 
 # Code changes
-* quick-chart
+* quick-chart (ticket)
 * PV name search time (Done)
 
 # Problems
 
-* Fix init script ordering (shutdown engine before etl)
+* Fix init script ordering (shutdown engine before etl) (MD)
 * xf23id-ca Webapp is not in correct state
 * Where do invalid time stamps come from? (MD)
 
