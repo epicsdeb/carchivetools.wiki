@@ -1,5 +1,7 @@
 # TODO
 
+TODO list from Murali's visit to BNL (Dec. 2014)
+
 * Build from source (Done)
 
 ## Information
