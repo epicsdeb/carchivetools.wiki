@@ -44,7 +44,9 @@ The following examples will demonstrate both CLI (beginning with '$') and python
 The Channel Archiver backend is capable of simultaneous searching of several Archive Keys.
 The list of keys to search is given as a list of key names or numbers.
 Names are allowed to contain wildcard characters '?' and '*'.
+
 The default is '*' which will search all keys.
+This may be overridden with the 'defaultarchs' configuration option.
 
 To search the keys 'key1', 'key2', and all keys beginning with 'other':
 
@@ -55,4 +57,26 @@ To search the keys 'key1', 'key2', and all keys beginning with 'other':
 
 ## Name Search
 
-To perform a simple name 
+Name searches are done with the CLI argrep or python arsearch().
+As of 2.0 both support search by wildcard, regular expression, or example string match.
+For historical reasons argrep default to regexp. while arsearch() defaults to wildcard syntax.
+
+Wildcard and regexp. matching is partial.
+For example 'lo' will match 'hello'.
+
+    $ argrep --wildcard 'LTB*ICT*Q-I'
+    LTB-BI{ICT:1}Q-I
+    ...
+    $ argrep --regexp 'LTB.*ICT.*Q-I'
+    LTB-BI{ICT:1}Q-I
+    ...
+
+    >>> arsearch(['LTB*ICT*Q-I'], match=WILDCARD)
+    set(['LTB-BI{ICT:1}Q-I',
+     ...)
+    >>> arsearch(['LTB.*ICT.*Q-I'], match=REGEXP)
+    set(['LTB-BI{ICT:1}Q-I',
+     ...)
+
+Note that the entries returned by arsearch() are a sub-class of 'str' having additional member variables.
+See the doc string for details.
