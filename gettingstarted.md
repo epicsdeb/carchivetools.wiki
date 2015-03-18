@@ -112,5 +112,5 @@ The layout of the HDF5 file is described in the
 The form of the returned value is a dictionary when the input is a list or tuple
 when a single name is requested.
 In either case the result is a pair of numpy arrays for each name.
-See the [doc string]([/epicsdeb/carchivetools/blob/master/carchive/untwisted.py#L122])
+See the [doc string](/epicsdeb/carchivetools/blob/master/carchive/untwisted.py#L122)
 for details.
