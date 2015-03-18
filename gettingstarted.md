@@ -58,8 +58,9 @@ To search the keys 'key1', 'key2', and all keys beginning with 'other':
 ## Name Search
 
 Name searches are done with the CLI argrep or python arsearch().
-As of 2.0 both support search by wildcard, regular expression, or example string match.
-For historical reasons argrep default to regexp. while arsearch() defaults to wildcard syntax.
+As of 2.0 both support search by wildcard, regular expression, or exact string match.
+For historical reasons argrep default to regexp, arget default to exact string,
+and arsearch() defaults to wildcard syntax.
 
 Wildcard and regexp. matching is partial.
 For example 'lo' will match 'hello'.
@@ -79,4 +80,37 @@ For example 'lo' will match 'hello'.
      ...)
 
 Note that the entries returned by arsearch() are a sub-class of 'str' having additional member variables.
-See the doc string for details.
+See the [doc string](/epicsdeb/carchivetools/blob/master/carchive/untwisted.py#L66) for details.
+
+## Printing Data to the CLI as text
+
+    $ arget --start '-1 min' --wildcard 'LTB*ICT*Q-I'
+    LTB-BI{ICT:1}Q-I
+    2015-03-18 18:51:44.711198 -0.00343209054212
+    ...
+    Found 45 points
+    ...
+
+Retrieves data from the past minute.
+See the [arget manpage](/epicsdeb/carchivetools/blob/master/arget.pod)
+for a list of time formats.
+
+The text output format of arget is intended to mimic the format of camonitor,
+but may differ in some respects.
+
+## Exporting Data to an HDF5 file
+
+    $ arget -E hdf5 --start '-1 min' --wildcard outfile.h5 'LTB*ICT*Q-I'
+
+The layout of the HDF5 file is described in the
+[arget manpage](/epicsdeb/carchivetools/blob/master/arget.pod).
+
+## Importing Data into Python
+
+    >>> retval=arget(['LTB*ICT*Q-I'], start='-1 m', match=WILDCARD)
+
+The form of the returned value is a dictionary when the input is a list or tuple
+when a single name is requested.
+In either case the result is a pair of numpy arrays for each name.
+See the [doc string]([/epicsdeb/carchivetools/blob/master/carchive/untwisted.py#L122])
+for details.
