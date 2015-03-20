@@ -16,7 +16,7 @@ is sufficient
 
 Additional sections my be included, and used with the '-C <section>' arguement, or the 'arsetdefault("section")' function.
 
-For an Archiver Appliance "host=http://hostname.local:17665/mgmt/bpl/getApplianceInfo"
+For an Archiver Appliance accessible as "http://hostname.local:17665/mgmt/bpl/getApplianceInfo"
 
     [DEFAULT]
     urltype=appl
