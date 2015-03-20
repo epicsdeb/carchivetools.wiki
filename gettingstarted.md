@@ -105,6 +105,8 @@ but may differ in some respects.
 The layout of the HDF5 file is described in the
 [arget manpage](/epicsdeb/carchivetools/blob/master/arget.pod).
 
+The python module carchive.h5data may be helpful in processing these files.
+
 ## Importing Data into Python
 
     >>> retval=arget(['LTB*ICT*Q-I'], start='-1 m', match=WILDCARD)
@@ -114,3 +116,12 @@ when a single name is requested.
 In either case the result is a pair of numpy arrays for each name.
 See the [doc string](/epicsdeb/carchivetools/blob/master/carchive/untwisted.py#L122)
 for details.
+
+## Troubleshooting
+
+When reporting problems or errors please enable full debugging output.
+
+    $ arget -vvv ...
+
+    >>> import logging
+    >>> logging.basicConfig(level=logging.DEBUG)
